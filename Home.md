@@ -1,3 +1,3 @@
-#Welcome to team Cane wiki!   
+#Welcome to Team Cane wiki!   
 
     
