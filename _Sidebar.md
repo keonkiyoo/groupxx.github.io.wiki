@@ -1,5 +1,6 @@
 [Home](https://github.com/keonkiyoo/groupxx.github.io/wiki)  
-[Homework](https://github.com/keonkiyoo/groupxx.github.io/wiki/Homework)    
+[Homework](https://github.com/keonkiyoo/groupxx.github.io/wiki/Homework)  
+[Log](https://docs.google.com/spreadsheets/d/1Qisxp0LfrxBZYtuFdu_hGO4DMZxhpb6ipflmAl13QJQ/edit#gid=1386834576)      
 [Team Members](https://github.com/keonkiyoo/groupxx.github.io/wiki/Team-Members)   
 [TimeLine](https://github.com/keonkiyoo/groupxx.github.io/wiki/TimeLine)   
 [Bill of Materials](https://github.com/keonkiyoo/groupxx.github.io/wiki/Bill-of-Materials)   
