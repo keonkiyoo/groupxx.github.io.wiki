@@ -9,6 +9,6 @@
 [Datasheets](https://github.com/keonkiyoo/groupxx.github.io/tree/master/DataSheets)                   
 [Schematic](https://github.com/keonkiyoo/groupxx.github.io/tree/master/Schematic)     
 [Product Design Specifications](https://github.com/keonkiyoo/groupxx.github.io/blob/master/Product%20Design%20Specifications/PDS_411_smartCane.pdf)
-[System Design Modelling](https://github.com/keonkiyoo/groupxx.github.io/tree/master/System%20Design%20and%20Modelling)
+[System Design Modelling](https://github.com/keonkiyoo/groupxx.github.io/tree/master/System%20Design%20and%20Modelling)    
 [Test Plan](https://github.com/keonkiyoo/groupxx.github.io/tree/master/Test%20Plan)
 
